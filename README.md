@@ -8,7 +8,7 @@
   </a>
   <img src="https://img.shields.io/badge/Open_to-Cloud_%2F_DevOps_%2F_Analyst_%2F_AI_Roles-0D9488?style=for-the-badge" alt="Open to Roles" />
   <img src="https://img.shields.io/badge/Final_Year-B.Tech_CSE_'27-D97706?style=for-the-badge" alt="Final Year" />
-  <img src="https://img.shields.io/github/followers/Tauhidxkingz?style=for-the-badge&color=6366F1" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/followers/tauhidxkingz?style=for-the-badge&color=6366F1" alt="GitHub Followers" />
 </div>
 
 <br/>
@@ -58,8 +58,8 @@ tauhid = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tauhidxkingz&show_icons=true&theme=tokyonight&hide_border=true" alt="Tauhid's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tauhidxkingz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tauhidxkingz&show_icons=true&theme=tokyonight&hide_border=true" alt="Tauhid's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tauhidxkingz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <br/>
